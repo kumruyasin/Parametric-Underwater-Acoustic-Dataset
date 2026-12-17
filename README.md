@@ -28,9 +28,9 @@ For each experimental configuration, measurements were performed in both the pri
 
 ## Dataset Access
 
-The experimental dataset is available at:
+The experimental dataset is organized into separate folders according to signal type and measurement configuration. Each folder contains a README document explaining the file naming conventions, experimental parameters, and contents of the recorded data. Researchers are encouraged to consult these documents before analyzing the data.
 
-[Insert dataset link]
+The experimental dataset is available at [Insert dataset link].
 
 ## Contact
 
