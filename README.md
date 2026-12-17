@@ -22,7 +22,7 @@ The following experimental parameters were investigated:
 - **Pulse durations:** 0.5, 1, 2, 4, and 8 cycles.
 - **Chip signal durations:** 0.5, 1, 2, 4, and 8 cycles/chip.
 - **Code lengths:** 2, 4, and 8 chips.
-- **Coding scheme:** Complementary Golay sequences.
+- **Coding sequence:** Complementary Golay sequences.
 
 For each experimental configuration, measurements were performed in both the primary and secondary acoustic fields. The primary field signal was first measured using the needle hydrophone. Subsequently, the needle hydrophone was removed from the water, and the difference-frequency signal was measured using the D/140/H hydrophone.
 
