@@ -34,6 +34,4 @@ The experimental dataset is available at:
 
 ## Contact
 
-For questions regarding the dataset, please contact the corresponding author:
-
-Yasin Kumru — yasin@ee.bilkent.edu.tr
+For questions regarding the dataset, please contact the corresponding author: Dr. Yasin Kumru (yasin@ee.bilkent.edu.tr).
