@@ -1,20 +1,39 @@
-# Experimental Dataset of Parametrically Generated Wideband Pulsed Signals and Chip Signals for Underwater Acoustics 
+# Experimental Dataset of Parametrically Generated Wideband Pulsed and Coded Signals for Underwater Acoustics
 
-  This repository contains experimental underwater acoustic data acquired in a laboratory test tank. The dataset includes pulsed and coded signals generated through nonlinear self-demodulation using a parametric array. Measurements cover various difference frequencies, pulse durations, chip signal durations and code lengths for coded signals.
+## Overview
 
-  We performed measurements in a labortaory test tank filled with fresh water.  We deployed a transmitting transducer at one end of the tank and drove it using a signal generator and a power amplifier. We created all the excitation waveforms using an arbitrary waveform composer software and downloaded the waveforms to the signal generator. We employed two different hydrophones for recception. We used needle hydrophone for the measurements performed in the primary acoustic field. We recorded the measured primary field signals using a digital oscilloscope. Besides, we used a D/140/H hydrophone for the measurements performed in the secondary acoustic field. The received signals obtained using D/140/H hydrophone was filtered using a low noise amplifier. Then, we used the same oscilloscope for recording. A detailed description of the measurement setup is available in	arXiv:2501.11974.
+This repository contains experimental underwater acoustic data acquired in a laboratory test tank. The dataset includes wideband pulsed and coded signals generated through nonlinear self-demodulation using a parametric array. Measurements cover various difference frequencies, pulse durations, chip signal durations, and code lengths.
 
-## Instructions
+## Experimental Setup
 
-We experimentally investigates the generation of very wideband pulsed signals and chip signals (for coded scheme) in the secondary acoustic field using a parametric acoustic approach based on self-demodulation. We applied square-root amplitude modulation to an 855 kHz carrier to generate the difference frequency signals at difference frequenceies of 10, 20, 40, and 80 kHz. 
+Measurements were performed in a laboratory test tank filled with fresh water. A transmitting transducer was positioned at one end of the tank and driven by a signal generator and a power amplifier. The excitation waveforms were designed using arbitrary waveform generation software and downloaded to the signal generator.
 
-For the pulsed scheme, we measured 0.5, 1, 2, 4, and 8-cycle pulses at 10, 20, 40, and 80 kHz. For the coded scheme, we examined chip signal lengths of 0.5, 1, 2, 4, and 8-cycles/chip and code lengths of 2, 4, and 8-chips. For the coded scheme, we constructed the coded excitation signals using complementary Golay sequences.
+Two hydrophones were used to measure the acoustic pressure signals: a needle hydrophone for the primary acoustic field and a D/140/H hydrophone for the secondary acoustic field. The signals received by the D/140/H hydrophone were conditioned using a low-noise amplifier. All measurements were recorded using a digital oscilloscope.
 
-We performed two measurements in the primary acoustic field and the secondary acoustic field. First, we measured the pressure wave at the primary 
-frequency using a needle hydrophone in every measurement. Subsequently, we removed the needle hydrophone from the  water and measured the pressure wave at the difference  frequency by the D/140/H hydrophone.
+A detailed description of the experimental setup is available in [arXiv:2501.11974](https://arxiv.org/abs/2501.11974).
 
-Do not hesitate to contact the corresponding author (yasin@ee.bilkent.edu.tr) if you have any questions about the dataset.
+## Dataset Description
 
-## Access to Dataset Files
+Square-root amplitude modulation was applied to an 855 kHz carrier to generate difference-frequency signals through nonlinear self-demodulation.
 
-The dataset is available on:
+The following experimental parameters were investigated:
+
+- **Difference frequencies:** 10, 20, 40, and 80 kHz.
+- **Pulse durations:** 0.5, 1, 2, 4, and 8 cycles.
+- **Chip signal durations:** 0.5, 1, 2, 4, and 8 cycles/chip.
+- **Code lengths:** 2, 4, and 8 chips.
+- **Coding scheme:** Complementary Golay sequences.
+
+For each experimental configuration, measurements were performed in both the primary and secondary acoustic fields. The primary field signal was first measured using the needle hydrophone. Subsequently, the needle hydrophone was removed from the water, and the difference-frequency signal was measured using the D/140/H hydrophone.
+
+## Dataset Access
+
+The experimental dataset is available at:
+
+[Insert dataset link]
+
+## Contact
+
+For questions regarding the dataset, please contact the corresponding author:
+
+Yasin Kumru — yasin@ee.bilkent.edu.tr
