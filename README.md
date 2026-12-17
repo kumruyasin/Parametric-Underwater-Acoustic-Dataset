@@ -15,3 +15,7 @@ We measured the noise in each channel without any transmission. The array was ke
 We also performed measurements in freshwater. We immersed a highly reflective material, a steel plate, in the water at a 5 cm depth (approximately). We fired the 64th element of the transducer and received the reflecting echoes from all elements.
 
 Do not hesitate to contact the corresponding author (yasin@ee.bilkent.edu.tr) if you have any questions about the dataset.
+
+## Access to Dataset Files
+
+The dataset is available on ...
