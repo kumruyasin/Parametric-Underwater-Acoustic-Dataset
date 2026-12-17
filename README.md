@@ -1,2 +1,3 @@
-# Data-for-Generating-Wideband-Signals
-The dataset contains the nonlinear underwater measurement data. The underwater dataset was measured in a laboratory test tank.
+# Data-for-Parametrically-Generating-Wideband-Signals-for-Underwater-Acoustics
+  This repository contains experimental underwater acoustic data acquired in a laboratory test tank. The dataset includes pulsed and coded signals generated through nonlinear self-demodulation using a parametric array. Measurements cover various difference frequencies, pulse durations, chip signal durations and code lengths for coded signals.
+  
